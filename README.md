@@ -3,7 +3,7 @@
 Simple CLI tool to create [Atomic Mail](https://atomicmail.io) accounts automatically.
 
 - Interactive prompts (no CLI flags required)
-- Scarnox hCaptcha solving
+- [Scarnox](https://scarnox.com) hCaptcha solving (cheap: ~**$0.65–$0.69 / 1k solves**)
 - Optional proxy rotation from `proxies.txt`
 - Handles identity collect + challenge flow (captcha / POW)
 - Saves results to two files:
@@ -62,6 +62,10 @@ email@atomicmail.io:password
 ```text
 email@atomicmail.io:password:seed phrase words...
 ```
+
+## Captcha (Scarnox)
+
+This tool uses [Scarnox](https://scarnox.com) for hCaptcha solving during signup. Pricing is low-cost (around **$0.65–$0.69 per 1,000 solves**, depending on captcha/proxy mode), so it’s practical for bulk account creation/testing.
 
 ## Notes
 
