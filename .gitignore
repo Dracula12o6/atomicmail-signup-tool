@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Local secrets/config
+.env
+
+# Generated account outputs (may contain credentials/seed phrases)
+accounts.txt
+accounts_full.txt
+accounts_login.txt
+
+# Logs
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Proxies (may contain credentials)
+proxies.txt
+
+# Local captures / artifacts
+*.har
+index-*.js
+dummy_server.py

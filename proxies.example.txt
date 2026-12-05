@@ -1,0 +1,6 @@
+# One proxy per line
+# Supported formats:
+# http://host:port
+# http://user:pass@host:port
+
+http://user:pass@127.0.0.1:8080
